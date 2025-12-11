@@ -11,7 +11,7 @@
 --   A grandMA3 Plugin which calculates the amount of actually patched coarse parameters.
 --   Written, with vibes, by Seth, in Seattle.
 --   
---   https://gitlab.com/kepsh/actualparameters
+--   https://github.com/sethdotfm/ActualParameters
 --   20250910 - Version 1.01
 
 -- Sum all rows from the DMXUniverse CoarseParams column.
